@@ -14,13 +14,13 @@
 - 資産:
     - 静的リソースは `public/`
     - スタイルは `src/style.css` と `src/assets/` を参照。
-- ビルド成果物は `dist/`。CLI エントリは `dist/cli.ts` にバンドルされる。
+- ビルド成果物は `dist/`。CLI (`bun serve`) はリポジトリ直下の `serve-cli.ts` で、バンドルせずに実行する。
 - 設定: TypeScript 設定は `tsconfig.json`、アプリ用は `tsconfig.app.json`。Vite 設定は `vite.config.ts` を参照。
 
 ## コーディング規約と命名
 
 - 言語: TypeScript + Vue SFC (`<script setup>`)。型を積極的に付け、`any` は避ける。
-- フォーマット: Prettier を使用。インデントは 2 スペース、シングルクォートと末尾セミコロンなしがデフォルト。
+- フォーマット: Prettier を使用。インデントは 2 スペース、ダブルクォートと末尾セミコロンあり (Prettier の既定)。
 - スタイル: Tailwind CSS v4 を利用。ユーティリティは冗長化を避け、`tailwind-merge` で衝突を解消。
 - 子コンポーネントで `v-model` を扱う場合は、可能な限り `defineModel` を利用する。
 - 命名: コンポーネントは PascalCase、Composable は `useXxx`、ユーティリティは camelCase。ファイルは機能ベースでグループ化。
